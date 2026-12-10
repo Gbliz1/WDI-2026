@@ -8,7 +8,6 @@
 #define MAX_W_DRUZYNIE 5
 #define MAX_MECZOW 6
 #define MAX_NAPIS 30
-
 enum Kategoria
 {
     BRAK_KAT = 0,
