@@ -54,7 +54,6 @@ int main(void)
             znaleziono = 1;
             break;
         }
-
         i = polowa - 1;
 
         while (i > 0 && indeksy[i] == n - polowa + i)
